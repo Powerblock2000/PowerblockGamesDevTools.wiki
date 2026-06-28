@@ -5,4 +5,12 @@ This plugin for Godot is _SUPER_ helpful if you want to get started making games
 
 but first you goatta install it!
 
-## Installation
+## Installation (GITHUB)
+1. Download zip from [here](https://github.com/Powerblock2000/PowerblockGamesDevTools/releases)
+2. Extract into `addons` folder in godot
+3. Enable plugin in godot settings and sign in
+4. DONE!
+
+## Intallation (Godot Assest Store)
+
+**_Coming soon..._**
