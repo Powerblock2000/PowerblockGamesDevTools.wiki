@@ -27,6 +27,8 @@ You can also call NakamaManager for some specific functions like getting the `us
 
 _**NONE**_ of these functions WORK in the plugin, they are placeholders for using it in the actual server, therefore when writing login you should always check for null responses
 
+For information on how Nakama works, check out the [Docs](https://heroiclabs.com/docs/nakama/getting-started/?utm_source=NOSS%20Secure&utm_medium=Banner&utm_campaign=NOSS%20Documentation%20Secure)
+
 Example:
 
 ```gdscript
