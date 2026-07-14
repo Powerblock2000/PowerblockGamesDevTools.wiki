@@ -17,7 +17,7 @@ Once you're a Dev you should see a button to download the portal. Click that and
 
 ## Installation
 
-The Dev Portal is VERY easy to install, just download the executable for you platform and your set!
+The Dev Portal is VERY easy to install, just download the executable for you platform and you're set!
 
 ## Creating a Game
 
